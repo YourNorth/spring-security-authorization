@@ -4,6 +4,7 @@ import org.springframework.security.core.annotation.AuthenticationPrincipal;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.GetMapping;
+import wf.garnier.spring.security.authorization.user.DemoUser;
 
 @Controller
 class DemoController {
@@ -18,5 +19,4 @@ class DemoController {
 		model.addAttribute("name", user.getEmail());
 		return "private";
 	}
-
 }
